@@ -1,64 +1,64 @@
 Rank,Name,Symbol,marketcap,price (USD),country,Size Category
 1,RTX,RTX,278038708224,206.04,United States,Large
-2,Safran,SAF.PA,144996470898,350.949,France,Large
+2,Safran,SAF.PA,142580822209,345.102,France,Large
 3,Lockheed Martin,LMT,140991381504,610.34,United States,Large
 4,General Dynamics,GD,100588068864,372.24,United States,Large
 5,Northrop Grumman,NOC,80762241024,568.49,United States,Medium
-6,BAE Systems,BA.L,80362456426,27.5084,United Kingdom,Medium
+6,BAE Systems,BA.L,78648410408,26.9216,United Kingdom,Medium
 7,Honeywell,HON,72281579520,227.76,United States,Medium
-8,Thales,HO.PA,60630817854,294.974,France,Medium
+8,Thales,HO.PA,59561945239,289.774,France,Medium
 9,Honeywell Aerospace,HONA,51362328576,162.01,United States,Medium
 10,L3Harris Technologies,LHX,49508917248,265.89,United States,Small
-11,Rheinmetall,RHM.F,40698658270,872.088,Germany,Small
-12,China State Shipbuilding Corporation (CSSC),600150.SS,40285047334,5.35305,China,Small
-13,Hindustan Aeronautics,HAL.NS,39731106307,59.4088,India,Small
+11,China State Shipbuilding Corporation (CSSC),600150.SS,41461032179,5.50932,China,Small
+12,Rheinmetall,RHM.F,40187781885,861.141,Germany,Small
+13,Hindustan Aeronautics,HAL.NS,39838440000,59.5693,India,Small
 14,Elbit Systems,ESLT,37107703808,791.51,Israel,Small
-15,SAAB AB,SAAB-B.ST,37063275574,68.7568,Sweden,Small
-16,Leonardo,LDO.MI,35371762230,61.3244,Italy,Small
-17,Kongsberg Gruppen,KOG.OL,34190904488,38.8887,Norway,Small
-18,Bharat Electronics,BEL.NS,33334960865,4.56032,India,Small
-19,Aselsan,ASELS.IS,31082266446,6.81629,Turkey,Small
-20,China National Nuclear Power,601985.SS,30019313953,1.45952,China,Small
-21,Dassault Aviation,AM.PA,29329718387,384.599,France,Small
-22,AVIC Shenyang Aircraft Company Limited,600760.SS,17768436704,6.26768,China,Small
-23,Indra Sistemas,IDR.MC,12697700235,72.6704,Spain,Small
+15,SAAB AB,SAAB-B.ST,36395201445,67.5175,Sweden,Small
+16,Leonardo,LDO.MI,35141796581,60.9257,Italy,Small
+17,Kongsberg Gruppen,KOG.OL,34605124236,39.3598,Norway,Small
+18,Bharat Electronics,BEL.NS,33658132705,4.60454,India,Small
+19,Aselsan,ASELS.IS,31578084206,6.92502,Turkey,Small
+20,China National Nuclear Power,601985.SS,29719616519,1.44494,China,Small
+21,Dassault Aviation,AM.PA,28829611607,378.041,France,Small
+22,AVIC Shenyang Aircraft Company Limited,600760.SS,17791646578,6.27587,China,Small
+23,Indra Sistemas,IDR.MC,12521693284,71.5823,Spain,Small
 24,Huntington Ingalls Industries,HII,12163469312,308.67,United States,Small
-25,Hensoldt,HAG.F,11649654148,100.863,Germany,Small
+25,Hensoldt,HAG.F,11457997600,99.2034,Germany,Small
 26,Leonardo DRS,DRS,9795658752,36.74,United States,Small
-27,Hanwha Systems,272210.KS,9182585828,49.1065,South Korea,Small
-28,CSG N.V. (The Czechoslovak Group),CSG.AS,9149050508,9.14905,Czech Republic,Small
-29,AeroVironment,AVAV,6902059008,135.82,United States,Small
-30,LIG Defense & Aerospace,079550.KS,6838535994,313.045,South Korea,Small
+27,Hanwha Systems,272210.KS,9401320899,50.2763,South Korea,Small
+28,CSG N.V. (The Czechoslovak Group),CSG.AS,8988159255,8.98816,Czech Republic,Small
+29,LIG Defense & Aerospace,079550.KS,6932281635,317.336,South Korea,Small
+30,AeroVironment,AVAV,6902059008,135.82,United States,Small
 31,Kratos Defense &amp; Security Solutions,KTOS,6101944320,32.41,United States,Small
-32,TKMS,TKMS.DE,5891969092,92.7524,Germany,Small
-33,Mercury Systems,MRCY,5550012416,91.1,United States,Small
-34,NextVision Stabilized Systems,NXSN.TA,5482435019,59.1578,Israel,Small
+32,TKMS,TKMS.DE,5791660654,91.1733,Germany,Small
+33,NextVision Stabilized Systems,NXSN.TA,5742125052,61.96,Israel,Small
+34,Mercury Systems,MRCY,5550012416,91.1,United States,Small
 35,VSE Corporation,VSEC,5123022848,182.5,United States,Small
-36,Bharat Dynamics,BDL.NS,4537659487,12.379,India,Small
-37,QinetiQ,QQ.L,3601543229,7.09018,United Kingdom,Small
+36,Bharat Dynamics,BDL.NS,4551706376,12.4173,India,Small
+37,QinetiQ,QQ.L,3558752065,7.00594,United Kingdom,Small
 38,V2X,VVX,2532272384,80.77,United States,Small
 39,Lyntris Inc.,LYNX,1601261056,13.81,United States,Small
 40,Applied Aerospace &amp; Defense,AADX,1451553408,8.42,United States,Small
 41,Voyager Technologies,VOYG,1325800576,21.35,United States,Small
-42,MilDef Group,MILDEF.ST,1263438153,26.8275,Sweden,Small
+42,MilDef Group,MILDEF.ST,1250318513,26.5489,Sweden,Small
 43,AEVEX Corp.,AVEX,1176359296,17.0,United States,Small
-44,H&amp;K AG (Heckler &amp; Koch),MLHK.PA,1071524947,30.1984,Germany,Small
-45,Vincorion SE,V1NC.DE,911345969,18.2269,Germany,Small
-46,Avon Protection,AVON.L,876618086,30.8016,United Kingdom,Small
+44,H&amp;K AG (Heckler &amp; Koch),MLHK.PA,1038893170,29.2788,Germany,Small
+45,Vincorion SE,V1NC.DE,904197974,18.084,Germany,Small
+46,Avon Protection,AVON.L,869465280,30.5503,United Kingdom,Small
 47,"Sturm, Ruger &amp; Co",RGR,829111680,51.89,United States,Small
-48,DroneShield,DRO.AX,773738959,0.8354,Australia,Small
+48,DroneShield,DRO.AX,773764899,0.835392,Australia,Small
 49,Xtend AI Robotics,XTND,723920384,2.76,United States,Small
-50,Snt Dynamics,003570.KS,588325442,23.6103,South Korea,Small
+50,Snt Dynamics,003570.KS,580377780,23.2914,South Korea,Small
 51,TAT Technologies,TATT,543842048,41.84,Israel,Small
 52,The Elmet Group,ELMT,541165632,17.65,United States,Small
-53,Lubawa,LBW.WA,333397215,2.21865,Poland,Small
+53,Lubawa,LBW.WA,342230917,2.27744,Poland,Small
 54,Red Cat Holdings,RCAT,319680032,2.09,United States,Small
 55,Outdoor Holding Company,POWW,318551072,2.83,United States,Small
-56,Gabler Group AG,XK4.F,293625947,48.5332,Germany,Small
-57,NSE SA,ALNSE.PA,152136045,46.1605,France,Small
+56,Gabler Group AG,XK4.F,293057027,48.4392,Germany,Small
+57,NSE SA,ALNSE.PA,157517585,47.7933,France,Small
 58,Swarmer,SWMR,117965824,6.08,United States,Small
 59,AIRO Group Holdings,AIRO,101943744,3.2,United States,Small
 60,"Merlin, Inc.",MRLN,67248264,0.6566,United States,Small
 61,First Breach Inc.,FBDT,45196932,0.9401,United States,Small
-62,VEEM Ltd,VEE.AX,44057377,0.300222,Australia,Small
-63,W5 Solutions AB,W5.ST,42956517,2.19622,Sweden,Small
+62,W5 Solutions AB,W5.ST,44890810,2.29512,Sweden,Small
+63,VEEM Ltd,VEE.AX,41977456,0.286049,Australia,Small
