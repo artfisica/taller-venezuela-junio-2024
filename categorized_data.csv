@@ -1,64 +1,64 @@
 Rank,Name,Symbol,marketcap,price (USD),country,Size Category
-1,RTX,RTX,281979092992,208.96,United States,Large
-2,Safran,SAF.PA,145524874887,352.228,France,Large
-3,Lockheed Martin,LMT,144913825792,627.32,United States,Large
-4,General Dynamics,GD,102812016640,380.47,United States,Large
-5,Northrop Grumman,NOC,82788081664,582.75,United States,Medium
-6,BAE Systems,BA.L,80452977512,27.5451,United Kingdom,Medium
-7,Honeywell,HON,74953736192,236.18,United States,Medium
-8,Thales,HO.PA,62715319142,305.115,France,Medium
-9,Honeywell Aerospace,HONA,54824312832,172.93,United States,Medium
-10,L3Harris Technologies,LHX,50989207552,273.84,United States,Medium
-11,Rheinmetall,RHM.F,42906033985,919.387,Germany,Small
-12,China State Shipbuilding Corporation (CSSC),600150.SS,41611290886,5.52928,China,Small
-13,Elbit Systems,ESLT,39427190784,840.85,Israel,Small
-14,SAAB AB,SAAB-B.ST,39373930962,73.0434,Sweden,Small
-15,Hindustan Aeronautics,HAL.NS,38968451546,58.2684,India,Small
-16,Leonardo,LDO.MI,38522677943,66.7872,Italy,Small
-17,Kongsberg Gruppen,KOG.OL,36079562591,41.0454,Norway,Small
-18,Aselsan,ASELS.IS,35080319841,7.69305,Turkey,Small
-19,Bharat Electronics,BEL.NS,31249389921,4.27501,India,Small
-20,China National Nuclear Power,601985.SS,30261138507,1.47127,China,Small
-21,Dassault Aviation,AM.PA,30167841906,396.044,France,Small
-22,AVIC Shenyang Aircraft Company Limited,600760.SS,18743756627,6.61172,China,Small
-23,Indra Sistemas,IDR.MC,13464576502,76.9967,Spain,Small
-24,Huntington Ingalls Industries,HII,12745890816,323.45,United States,Small
-25,Hensoldt,HAG.F,12037647784,104.222,Germany,Small
-26,Hanwha Systems,272210.KS,11130467578,59.5234,South Korea,Small
-27,Leonardo DRS,DRS,10083609600,37.82,United States,Small
-28,CSG N.V. (The Czechoslovak Group),CSG.AS,9400191618,9.40019,Czech Republic,Small
-29,LIG Defense & Aerospace,079550.KS,7468951950,341.903,South Korea,Small
-30,AeroVironment,AVAV,6516352000,128.23,United States,Small
-31,TKMS,TKMS.DE,6147667879,96.7776,Germany,Small
-32,Kratos Defense &amp; Security Solutions,KTOS,6052051968,32.145,United States,Small
-33,NextVision Stabilized Systems,NXSN.TA,5503215644,59.3821,Israel,Small
-34,VSE Corporation,VSEC,5495248896,195.76,United States,Small
-35,Mercury Systems,MRCY,5263068672,86.39,United States,Small
-36,Bharat Dynamics,BDL.NS,4206769627,11.4763,India,Small
-37,QinetiQ,QQ.L,3549529956,7.00084,United Kingdom,Small
-38,V2X,VVX,2413136384,76.97,United States,Small
-39,Lyntris Inc.,LYNX,1915483904,16.52,United States,Small
-40,Applied Aerospace &amp; Defense,AADX,1451553408,8.42,United States,Small
-41,MilDef Group,MILDEF.ST,1374382445,29.1833,Sweden,Small
-42,Voyager Technologies,VOYG,1367406464,22.02,United States,Small
-43,AEVEX Corp.,AVEX,1321674368,19.1,United States,Small
-44,H&amp;K AG (Heckler &amp; Koch),MLHK.PA,981125594,27.6507,Germany,Small
-45,Vincorion SE,V1NC.DE,968839677,19.3768,Germany,Small
-46,DroneShield,DRO.AX,963776008,1.04031,Australia,Small
-47,Avon Protection,AVON.L,918337629,32.2675,United Kingdom,Small
-48,"Sturm, Ruger &amp; Co",RGR,849244352,53.15,United States,Small
-49,TAT Technologies,TATT,739443008,42.77,Israel,Small
-50,The Elmet Group,ELMT,697843072,22.76,United States,Small
-51,Xtend AI Robotics,XTND,681953984,2.6,United States,Small
-52,Snt Dynamics,003570.KS,603197083,24.2072,South Korea,Small
-53,Red Cat Holdings,RCAT,364037568,2.38,United States,Small
-54,Lubawa,LBW.WA,363733814,2.42053,Poland,Small
-55,Outdoor Holding Company,POWW,315174208,2.8,United States,Small
-56,Gabler Group AG,XK4.F,311411256,51.4729,Germany,Small
-57,NSE SA,ALNSE.PA,159830694,48.4952,France,Small
-58,Swarmer,SWMR,133099600,6.86,United States,Small
-59,AIRO Group Holdings,AIRO,104173760,3.27,United States,Small
-60,W5 Solutions AB,W5.ST,59821366,3.05847,Sweden,Small
+1,RTX,RTX,282437910528,209.3,United States,Large
+2,Lockheed Martin,LMT,146528550912,634.31,United States,Large
+3,Safran,SAF.PA,144904507504,350.726,France,Large
+4,General Dynamics,GD,103457849344,382.86,United States,Large
+5,Northrop Grumman,NOC,83499827200,587.76,United States,Medium
+6,BAE Systems,BA.L,80325671898,27.5074,United Kingdom,Medium
+7,Honeywell,HON,74011181056,233.21,United States,Medium
+8,Thales,HO.PA,62803982202,305.547,France,Medium
+9,Honeywell Aerospace,HONA,53955649536,170.19,United States,Medium
+10,L3Harris Technologies,LHX,51374645248,275.91,United States,Medium
+11,China State Shipbuilding Corporation (CSSC),600150.SS,43210445958,5.74178,China,Small
+12,Rheinmetall,RHM.F,42411566880,908.792,Germany,Small
+13,Elbit Systems,ESLT,39956107264,852.13,Israel,Small
+14,SAAB AB,SAAB-B.ST,39237383262,72.7901,Sweden,Small
+15,Leonardo,LDO.MI,38214585220,66.253,Italy,Small
+16,Hindustan Aeronautics,HAL.NS,37463534421,56.0181,India,Small
+17,Kongsberg Gruppen,KOG.OL,35706804797,40.6214,Norway,Small
+18,Aselsan,ASELS.IS,34818620428,7.63566,Turkey,Small
+19,Bharat Electronics,BEL.NS,31306999877,4.28289,India,Small
+20,China National Nuclear Power,601985.SS,30504506818,1.48311,China,Small
+21,Dassault Aviation,AM.PA,30116968302,395.376,France,Small
+22,AVIC Shenyang Aircraft Company Limited,600760.SS,18911728900,6.67097,China,Small
+23,Indra Sistemas,IDR.MC,13463510486,77.0177,Spain,Small
+24,Huntington Ingalls Industries,HII,12732886016,323.12,United States,Small
+25,Hensoldt,HAG.F,12068151117,104.486,Germany,Small
+26,Hanwha Systems,272210.KS,11384695339,60.8829,South Korea,Small
+27,Leonardo DRS,DRS,10155596800,38.09,United States,Small
+28,CSG N.V. (The Czechoslovak Group),CSG.AS,9248064462,9.24806,Czech Republic,Small
+29,LIG Defense & Aerospace,079550.KS,7443433893,340.735,South Korea,Small
+30,AeroVironment,AVAV,6538712064,128.67,United States,Small
+31,Kratos Defense &amp; Security Solutions,KTOS,6083117056,32.31,United States,Small
+32,TKMS,TKMS.DE,6063345190,95.4502,Germany,Small
+33,NextVision Stabilized Systems,NXSN.TA,5449818416,58.8059,Israel,Small
+34,VSE Corporation,VSEC,5400648704,192.39,United States,Small
+35,Mercury Systems,MRCY,5345313792,87.74,United States,Small
+36,Bharat Dynamics,BDL.NS,4213267151,11.494,India,Small
+37,QinetiQ,QQ.L,3520489093,6.94356,United Kingdom,Small
+38,V2X,VVX,2433201408,77.61,United States,Small
+39,Lyntris Inc.,LYNX,1935195264,16.69,United States,Small
+40,Applied Aerospace &amp; Defense,AADX,1434313984,8.32,United States,Small
+41,MilDef Group,MILDEF.ST,1368011787,29.048,Sweden,Small
+42,Voyager Technologies,VOYG,1331389440,21.44,United States,Small
+43,AEVEX Corp.,AVEX,1325826176,19.16,United States,Small
+44,H&amp;K AG (Heckler &amp; Koch),MLHK.PA,1034867509,29.1653,Germany,Small
+45,DroneShield,DRO.AX,986903826,1.06528,Australia,Small
+46,Vincorion SE,V1NC.DE,955827746,19.1166,Germany,Small
+47,Avon Protection,AVON.L,902193271,31.7003,United Kingdom,Small
+48,"Sturm, Ruger &amp; Co",RGR,830230144,51.96,United States,Small
+49,TAT Technologies,TATT,734602176,42.49,Israel,Small
+50,The Elmet Group,ELMT,704895040,22.99,United States,Small
+51,Snt Dynamics,003570.KS,593399621,23.814,South Korea,Small
+52,Xtend AI Robotics,XTND,582283776,2.22,United States,Small
+53,Lubawa,LBW.WA,365782706,2.43417,Poland,Small
+54,Red Cat Holdings,RCAT,344153152,2.25,United States,Small
+55,Gabler Group AG,XK4.F,310552550,51.331,Germany,Small
+56,Outdoor Holding Company,POWW,306169216,2.72,United States,Small
+57,NSE SA,ALNSE.PA,164283516,49.8462,France,Small
+58,Swarmer,SWMR,142800736,7.36,United States,Small
+59,AIRO Group Holdings,AIRO,103218040,3.24,United States,Small
+60,W5 Solutions AB,W5.ST,57758360,2.95299,Sweden,Small
 61,"Merlin, Inc.",MRLN,57354600,0.56,United States,Small
-62,First Breach Inc.,FBDT,47028656,0.9782,United States,Small
-63,VEEM Ltd,VEE.AX,43891231,0.29909,Australia,Small
+62,First Breach Inc.,FBDT,46634428,0.97,United States,Small
+63,VEEM Ltd,VEE.AX,45615658,0.310841,Australia,Small
